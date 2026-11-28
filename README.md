@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Nettoyage et exploration de données — Dirty Cafe Sales
 
 ## Problème
@@ -11,4 +10,3 @@ Jeu de données `dirty_cafe_sales.csv` (10 000 transactions, 8 colonnes : `Trans
 * Standardiser les valeurs manquantes et parasites (`ERROR`, `UNKNOWN`) vers `NaN` avant de convertir les colonnes numériques (`pd.to_numeric`) et dates (`pd.to_datetime`).
 * Exploiter les relations métier entre variables (`Total Spent`, `Quantity`, `Price Per Unit` et médiane par `Item`) pour imputer les valeurs manquantes, utiliser la médiane sur les variables numériques discrètes ou asymétriques, et conserver les dates manquantes plutôt que d'inventer des dates de transaction.
 * Utiliser `groupby` et des visualisations pour guider les choix de nettoyage et d'imputation[cite: 1].
-EOF
