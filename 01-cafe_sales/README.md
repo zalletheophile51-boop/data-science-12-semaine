@@ -15,7 +15,7 @@ Objectif : auditer ces défauts, les corriger de façon cohérente et documenter
 
 ## Source des données
 
-Jeu de données `dirty_cafe_sales.csv` (Kaggle, « Cafe Sales - Dirty Data for Cleaning Training ») : [colle ici le lien Kaggle].
+Jeu de données `dirty_cafe_sales.csv` (Kaggle, « Cafe Sales - Dirty Data for Cleaning Training ») : [https://www.kaggle.com/datasets/rana963/dirty-cafe-sales].
 
 10 000 lignes et 8 colonnes : `Transaction ID`, `Item`, `Quantity`, `Price Per Unit`, `Total Spent`, `Payment Method`, `Location`, `Transaction Date`.
 
