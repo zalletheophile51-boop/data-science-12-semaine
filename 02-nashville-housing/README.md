@@ -16,7 +16,7 @@ Objectif : auditer ces défauts, les corriger quand c'est justifié, et document
 
 ## Source des données
 
-Fichier `Nashville_housing_data_2013_2016.csv` (Kaggle) : [colle ici le lien de la page Kaggle d'où tu as téléchargé le fichier].
+Fichier `Nashville_housing_data_2013_2016.csv` (Kaggle) : https://www.kaggle.com/datasets/tmthyjames/nashville-housing-data.
 
 56 636 lignes et 31 colonnes, pour des ventes du 2 janvier 2013 au 31 octobre 2016.
 
